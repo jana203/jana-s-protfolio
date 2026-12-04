@@ -13,7 +13,7 @@ Personal portfolio website of **Jana Aljedani**, a software engineering student 
 - JavaScript
 
 ## Live Demo
-
+ https://jana203.github.io/jana-s-protfolio/
 
 ## Files
 - `index.html`
